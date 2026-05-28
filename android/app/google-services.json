@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "877834413460",
+    "project_id": "spotja-76ef0",
+    "storage_bucket": "spotja-76ef0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877834413460:android:74518a91a20dcb6790db81",
+        "android_client_info": {
+          "package_name": "com.example.spotja"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPgRPhL2gRA9y6sPZGCEOKCtZwNx1tmjk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
